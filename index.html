@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chike Igwebuike — Screenwriter, Story Developer &amp; Filmmaker</title>
+  <meta name="description" content="Portfolio of Chike Igwebuike — screenwriter, story developer, filmmaker, and creative producer based in Lagos, Nigeria." />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body { background:#FAF9F7; color:#111; font-family:"Inter",system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+    .script-paper { font-family:"Courier Prime","Courier New",monospace; font-size:13px; line-height:1.45; color:#1A1A1A; }
+    .script-slug { font-weight:700; text-transform:uppercase; margin:1.5rem 0 .5rem; }
+    .script-action { margin-bottom:.75rem; }
+    .script-char { font-weight:700; text-transform:uppercase; margin-top:1rem; margin-left:32%; }
+    .script-paren { margin-left:24%; font-style:italic; }
+    .script-dialogue { margin-left:16%; margin-right:16%; margin-bottom:.5rem; }
+    .script-transition { text-align:right; text-transform:uppercase; font-weight:700; margin:1.25rem 0; }
+  </style>
+</head>
+<body class="bg-alabaster text-ink selection:bg-ink selection:text-alabaster">
+  <header class="sticky top-0 z-40 border-b border-hairline bg-alabaster/95 backdrop-blur-md">
+    <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-6 md:px-10">
+      <a href="#top" class="font-serif text-xl font-semibold tracking-tight">Chike Igwebuike</a>
+      <nav class="hidden items-center gap-8 text-xs uppercase tracking-[0.14em] text-muted md:flex" aria-label="Main navigation">
+        <a href="#filmography" class="transition-colors hover:text-ink">Filmography</a>
+        <a href="#script" class="transition-colors hover:text-ink">Sample Script</a>
+        <a href="#experience" class="transition-colors hover:text-ink">Experience</a>
+        <a href="#skills" class="transition-colors hover:text-ink">Skills</a>
+        <a href="#contact" class="transition-colors hover:text-ink">Contact</a>
+      </nav>
+      <button id="menu-button" class="border border-ink px-3 py-1.5 text-xs uppercase tracking-[0.14em] md:hidden" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+    </div>
+    <nav id="mobile-menu" class="hidden border-t border-hairline bg-alabaster px-6 py-4 md:hidden" aria-label="Mobile navigation">
+      <div class="flex flex-col gap-4 text-xs uppercase tracking-[0.14em] text-muted">
+        <a href="#filmography">Filmography</a>
+        <a href="#script">Sample Script</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 border-b border-hairline px-6 pb-20 pt-14 md:px-10 md:pb-28 md:pt-20 lg:grid-cols-12">
+      <div class="space-y-6 lg:col-span-7">
+        <p class="text-xs uppercase tracking-[0.2em] text-muted">Lagos, Nigeria · Screenwriter &amp; Story Developer</p>
+        <h1 class="font-serif text-5xl font-medium leading-[1.02] tracking-tight md:text-7xl">Stories rooted in identity, craft &amp; the screen.</h1>
+        <p class="max-w-xl text-base leading-relaxed text-muted md:text-lg">
+          Screenwriter, story developer, and filmmaker with ten years in Nigerian film, television, and radio.
+          Staff writer on <em class="font-medium text-ink">Low Priest</em> (AMVCA 2026 winner, Best M-Net Series),
+          Africa Magic Originals <em class="font-medium text-ink">Ebighi Ebi</em> and <em class="font-medium text-ink">Iwe</em>,
+          and show creator of <em class="font-medium text-ink">Mgbuka</em>. Currently Content Development Coordinator at FilmOne Studios.
+        </p>
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a href="#filmography" class="bg-ink px-6 py-3.5 text-xs uppercase tracking-[0.14em] text-alabaster transition-colors hover:bg-ink/85">Explore Filmography</a>
+          <a href="#script" class="border border-ink px-6 py-3.5 text-xs uppercase tracking-[0.14em] text-ink transition-colors hover:bg-surface">Read Sample Script</a>
+        </div>
+        <div class="grid grid-cols-1 gap-4 border-t border-hairline pt-6 text-sm sm:grid-cols-2">
+          <div><span class="mb-1 block text-[11px] uppercase tracking-[0.16em] text-muted">AMVCA 2026 Winner</span><span class="font-medium">Best M-Net Series — Low Priest (Staff Writer)</span></div>
+          <div><span class="mb-1 block text-[11px] uppercase tracking-[0.16em] text-muted">AFRIFF Winner &amp; AMVCA Nominee</span><span class="font-medium">Bride Untangled (Story Creator, Writer)</span></div>
+        </div>
+      </div>
+      <div class="lg:col-span-5">
+        <div class="relative mx-auto aspect-[4/5] w-full max-w-sm overflow-hidden border border-hairline bg-surface lg:ml-auto">
+          <img src="image.jpg" alt="Portrait of Chike Igwebuike" class="h-full w-full object-cover grayscale contrast-105" />
+        </div>
+      </div>
+    </section>
+
+    <section id="filmography" class="mx-auto max-w-6xl border-b border-hairline px-6 py-20 md:px-10 md:py-24">
+      <p class="mb-2 text-xs uppercase tracking-[0.2em] text-muted">Selected Works</p>
+      <h2 class="mb-10 font-serif text-4xl font-medium md:text-5xl">Filmography &amp; Projects</h2>
+      <div class="border-t border-ink">
+        <div id="filmography-list" class="divide-y divide-hairline"></div>
+      </div>
+    </section>
+
+    <section id="script" class="mx-auto max-w-6xl border-b border-hairline px-6 py-20 md:px-10 md:py-24">
+      <div class="mb-10">
+        <p class="mb-2 text-xs uppercase tracking-[0.2em] text-muted">Writing Sample</p>
+        <h2 class="font-serif text-4xl font-medium md:text-5xl">The Creeks Will Drown Your Dreams</h2>
+        <p class="mt-2 text-sm text-muted">Original screenplay excerpt by Chike Igwebuike — Niger Delta, 1994.</p>
+      </div>
+      <div class="max-h-[540px] overflow-y-auto border border-hairline bg-white p-6 shadow-sm md:p-12">
+        <div class="script-paper mx-auto max-w-2xl">
+          <p class="script-slug">EXT. NIGER DELTA CREEK — SUNSET — 1994</p>
+          <p class="script-action">Gold rays from the setting sun strike the settled waters of the Niger Delta creek.</p>
+          <p class="script-action">A paddle breaks the calm water. Canoes carry six or seven men, all covered in sand and sweat, home to a shanty village in the distant creeks.</p>
+          <p class="script-char">BOMA (V.O.)</p>
+          <p class="script-paren">(in pidgin)</p>
+          <p class="script-dialogue">They say Port Harcourt stories do not sell. They say it is hard to make it from Port Harcourt unless you are a child of the rich and powerful. When you come from the creeks of the Niger Delta, the dream becomes bleaker still.</p>
+          <p class="script-action">ABIYE, an athletic man in his early to mid-thirties, watches a freshwater fish tangled in a fishing line. His eyes burn with hope.</p>
+          <p class="script-action">KOKO, balding and roughly Abiye’s age, taps his shoulder.</p>
+          <p class="script-char">KOKO</p>
+          <p class="script-paren">(in Ijaw)</p>
+          <p class="script-dialogue">What are you worried about?</p>
+          <p class="script-char">ABIYE</p>
+          <p class="script-dialogue">Do I look worried?</p>
+          <p class="script-char">KOKO</p>
+          <p class="script-dialogue">It is written all over your face, my friend.</p>
+          <p class="script-action">Abiye smiles and joins in the singing as they sail home.</p>
+
+          <p class="script-slug">EXT. VILLAGE — SUNSET</p>
+          <p class="script-action">The men reach the floating village and tie up their boats. Abiye walks home with his shovel, bucket, and fish.</p>
+          <p class="script-action">His son, YOUNG BOMA, runs toward him and holds him tightly. Abiye swings him in the air.</p>
+          <p class="script-char">ABIYE</p>
+          <p class="script-dialogue">You are so light. Where is your mother? Has she not been feeding you well?</p>
+          <p class="script-action">NENGI walks from the house.</p>
+          <p class="script-char">NENGI</p>
+          <p class="script-dialogue">He has been playing all day. Every time I call him to eat, he runs outside.</p>
+
+          <p class="script-slug">INT. ABIYE’S SHANTY HOUSE — NIGHT</p>
+          <p class="script-action">The family eats supper. Abiye carries Boma on his lap and feeds him while Nengi clears the dishes.</p>
+          <p class="script-char">NENGI</p>
+          <p class="script-dialogue">We cannot go from suffering here to suffering in Port Harcourt. It will be worse in a big city. If we must suffer, let us suffer here. But when we leave, it should be the end of it.</p>
+          <p class="script-action">Abiye nods. Nengi presses his head against her chest.</p>
+          <p class="script-char">BOMA (V.O.)</p>
+          <p class="script-dialogue">If you must leave, make sure not to remain poor. That is the goal. That is the creed.</p>
+          <p class="script-transition">FADE OUT</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="mx-auto max-w-6xl border-b border-hairline px-6 py-20 md:px-10 md:py-24">
+      <p class="mb-2 text-xs uppercase tracking-[0.2em] text-muted">Career Timeline</p>
+      <h2 class="mb-12 font-serif text-4xl font-medium md:text-5xl">Professional Experience</h2>
+      <div class="divide-y divide-hairline border-y border-hairline">
+        <article class="grid grid-cols-1 gap-4 py-8 md:grid-cols-12">
+          <div class="md:col-span-4"><p class="text-xs uppercase tracking-[0.14em] text-muted">June 2026–Present</p><h3 class="mt-1 font-serif text-2xl font-medium">FilmOne Studios</h3></div>
+          <div class="md:col-span-8"><p class="mb-3 font-medium">Content Development Coordinator</p><p class="text-sm leading-relaxed text-muted">Moves projects from original ideas to commission, develops story concepts and pitches, writes script reviews and development reports, and coordinates with production, marketing, distribution, finance, vendors, crew, and talent.</p></div>
+        </article>
+        <article class="grid grid-cols-1 gap-4 py-8 md:grid-cols-12">
+          <div class="md:col-span-4"><p class="text-xs uppercase tracking-[0.14em] text-muted">2026</p><h3 class="mt-1 font-serif text-2xl font-medium">Bestie</h3></div>
+          <div class="md:col-span-8"><p class="mb-2 font-medium">Production Manager II</p><p class="text-sm text-muted">Directed by Toyin Abraham. Managed production and wrote daily production reports.</p></div>
+        </article>
+        <article class="grid grid-cols-1 gap-4 py-8 md:grid-cols-12">
+          <div class="md:col-span-4"><p class="text-xs uppercase tracking-[0.14em] text-muted">2025–Present</p><h3 class="mt-1 font-serif text-2xl font-medium">Blaze FM Anambra</h3></div>
+          <div class="md:col-span-8"><p class="mb-2 font-medium">Entertainment Show Host</p><p class="text-sm text-muted">Hosts the station’s entertainment show.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="mx-auto max-w-6xl border-b border-hairline px-6 py-20 md:px-10 md:py-24">
+      <p class="mb-2 text-xs uppercase tracking-[0.2em] text-muted">Capabilities &amp; Credentials</p>
+      <h2 class="mb-12 font-serif text-4xl font-medium md:text-5xl">Core Skills &amp; Training</h2>
+      <div class="mb-16 grid grid-cols-1 border-l border-t border-hairline sm:grid-cols-2 lg:grid-cols-4">
+        <div class="border-b border-r border-hairline p-6"><h3 class="mb-3 text-xs font-semibold uppercase tracking-[0.16em]">Writing &amp; Development</h3><p class="text-sm leading-relaxed text-muted">Screenwriting, script coverage, story development, story research, and Igbo dialogue.</p></div>
+        <div class="border-b border-r border-hairline p-6"><h3 class="mb-3 text-xs font-semibold uppercase tracking-[0.16em]">Production</h3><p class="text-sm leading-relaxed text-muted">Production management, daily reporting, creative producing, scheduling, and budgeting support.</p></div>
+        <div class="border-b border-r border-hairline p-6"><h3 class="mb-3 text-xs font-semibold uppercase tracking-[0.16em]">Directing &amp; On Air</h3><p class="text-sm leading-relaxed text-muted">Film and television directing, radio and television presenting, and show hosting.</p></div>
+        <div class="border-b border-r border-hairline p-6"><h3 class="mb-3 text-xs font-semibold uppercase tracking-[0.16em]">Communication</h3><p class="text-sm leading-relaxed text-muted">Pitch documents, development reports, content strategy, and social media.</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="mx-auto max-w-6xl px-6 py-20 md:px-10 md:py-28">
+      <div class="grid grid-cols-1 items-end gap-10 lg:grid-cols-12">
+        <div class="lg:col-span-7"><p class="mb-3 text-xs uppercase tracking-[0.2em] text-muted">Inquiries &amp; Commissions</p><h2 class="font-serif text-5xl font-medium leading-tight md:text-6xl">Let’s build the next story.</h2></div>
+        <div class="space-y-4 text-sm lg:col-span-5">
+          <div class="flex items-center justify-between border-b border-hairline pb-3"><span class="text-[11px] uppercase tracking-[0.14em] text-muted">Email</span><button id="copy-email" class="font-medium hover:underline">princeigwebuikechike@gmail.com</button></div>
+          <div class="flex items-center justify-between border-b border-hairline pb-3"><span class="text-[11px] uppercase tracking-[0.14em] text-muted">Phone</span><a href="tel:+2349065449483" class="font-medium hover:underline">+234 906 544 9483</a></div>
+          <div class="flex items-center justify-between border-b border-hairline pb-3"><span class="text-[11px] uppercase tracking-[0.14em] text-muted">Portfolio</span><a href="https://onyeakuko.disha.page" target="_blank" rel="noopener noreferrer" class="font-medium hover:underline">onyeakuko.disha.page ↗</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-hairline py-8">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 text-xs text-muted sm:flex-row md:px-10"><span>© 2026 Chike Igwebuike</span><span>Lagos, Nigeria</span></div>
+  </footer>
+
+  <div id="toast" class="pointer-events-none fixed bottom-6 right-6 z-50 opacity-0 transition-opacity duration-200 bg-ink px-4 py-3 text-xs uppercase tracking-[0.14em] text-alabaster"></div>
+
+  <script>
+    const filmography = [
+      ["Mgbuka","2025","Show Creator","Africa Magic Original / Africa Magic Igbo"],
+      ["The Morayo Show","2026","Reality Show Writer","Morayo Afolabi-Brown"],
+      ["Low Priest","2025","Staff Writer","Africa Magic Original · AMVCA 2026 Winner, Best M-Net Series"],
+      ["Ebighi Ebi","2024","Staff Writer","Africa Magic Original"],
+      ["Iwe","2023","Staff Writer","Africa Magic Original"],
+      ["Bestie","2026","Production Manager II","Directed by Toyin Abraham"],
+      ["Bride Untangled","—","Story Creator, Writer","AFRIFF Winner · AMVCA Nominee"],
+      ["Dead End","—","Story Creator, Screenwriter","Okike Media"],
+      ["Vaults","—","Story Creator, Screenwriter","Efe Irele"],
+      ["Lost","—","Writer, Director, Producer","Pan Atlantic University"],
+      ["Edo","—","Writer, Director, Producer","BlackBreast Films"]
+    ];
+    document.getElementById("filmography-list").innerHTML = filmography.map(([title, year, role, note]) => `
+      <div class="grid grid-cols-1 items-baseline gap-2 px-1 py-5 transition-colors hover:bg-surface/60 md:grid-cols-12 md:gap-4">
+        <div class="font-serif text-2xl font-medium md:col-span-4">${title}</div>
+        <div class="text-xs text-muted md:col-span-1">${year}</div>
+        <div class="text-sm font-medium md:col-span-3">${role}</div>
+        <div class="text-sm text-muted md:col-span-4">${note}</div>
+      </div>`).join("");
+
+    const menuButton = document.getElementById("menu-button");
+    const mobileMenu = document.getElementById("mobile-menu");
+    menuButton.addEventListener("click", () => {
+      const open = mobileMenu.classList.toggle("hidden") === false;
+      menuButton.setAttribute("aria-expanded", String(open));
+    });
+    mobileMenu.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      mobileMenu.classList.add("hidden");
+      menuButton.setAttribute("aria-expanded", "false");
+    }));
+
+    document.getElementById("copy-email").addEventListener("click", async () => {
+      const toast = document.getElementById("toast");
+      try {
+        await navigator.clipboard.writeText("princeigwebuikechike@gmail.com");
+        toast.textContent = "Email copied to clipboard";
+      } catch {
+        toast.textContent = "Could not copy email";
+      }
+      toast.classList.remove("opacity-0", "pointer-events-none");
+      setTimeout(() => toast.classList.add("opacity-0", "pointer-events-none"), 2200);
+    });
+  </script>
+</body>
+</html>
